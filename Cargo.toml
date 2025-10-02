@@ -1,0 +1,18 @@
+[package]
+name = "doublezero_pda_derivation"
+version = "0.3.0"
+edition = "2021"
+
+[lib]
+name = "doublezero_pda_derivation"
+path = "src/lib.rs"
+
+[[bin]]
+name = "doublezero_pda_derivation"
+path = "src/main.rs"
+
+[dependencies]
+solana-sdk = "~1.18"
+clap = { version = "4", features = ["derive"] }
+base64 = "0.22"
+urlencoding = "2"
